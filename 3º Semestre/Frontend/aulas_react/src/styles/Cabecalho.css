@@ -1,0 +1,13 @@
+.cabecalho{
+    background-color: #CD1207;
+    color: white;
+    display: flex;
+    padding: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 4px 6px black;
+}
+
+.cabecalho img{
+    height: 40px;
+}

@@ -1,0 +1,71 @@
+.container {
+  width: 500px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+
+.btn-adicionar {
+  background-color: #e30613;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-limpar {
+  margin-top: 15px;
+  background-color: #e30613;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.item {
+  border: 1px solid #8e8e8e;  
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.item p {
+  display: inline;
+  margin: 0;
+}
+
+.btn-excluir {
+  border-radius: 4px;
+  float: right;              
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 3px 8px;
+  cursor: pointer;
+}

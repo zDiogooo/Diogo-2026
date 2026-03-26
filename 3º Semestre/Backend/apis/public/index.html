@@ -1,0 +1,17 @@
+<title>document </title>
+</head>
+<body>
+    <h2>📍mei di in bahia</h2>
+    <input type="text" id="id">
+    <button onclick="carregarImagem()">mostrar</button>
+    <img id="dog" src="" alt="">
+
+    <script>
+        async function carregarImagem() {
+            const id = document.getElementById('id').value;
+            const resposta = await fetch(`/dogs/${id}`);
+            const data = await response.json();
+            document.getElementById('dog').src = resposta.url
+        }
+    </script>
+    </body>
